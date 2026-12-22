@@ -29,7 +29,4 @@ A NosTale private server with its own content, events and systems.
 
 ## GitHub stats
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mochi-NT&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mochi-NT&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+<img src="assets/stats.svg" alt="GitHub stats: commits, repositories and languages, private repositories included" />

@@ -1,0 +1,31 @@
+name: Update stats card
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the card
+        id: draw
+        env:
+          # Fine-grained token of the owner: all repositories, Contents read-only.
+          GH_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::Secret STATS_TOKEN is missing, card not updated"; exit 0; fi
+          python3 scripts/stats.py
+      - name: Save the card
+        run: |
+          git add assets/stats.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "Mochi-NT"
+          git config user.email "zombieapicw@gmail.com"
+          git commit -m "Update stats card"
+          git push
