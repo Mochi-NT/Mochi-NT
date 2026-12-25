@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="232" viewBox="0 0 720 232" role="img" aria-label="GitHub stats of Mochi-NT: 2133 commits in 16 repositories">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="232" viewBox="0 0 720 232" role="img" aria-label="GitHub stats of Mochi-NT: 2469 commits in 16 repositories">
 <rect width="720" height="232" rx="8" fill="#0d1117"/>
-<text x="28" y="54" fill="#58a6ff" font-size="30" font-weight="600" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">2,133</text><text x="28" y="77" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">commits</text>
-<text x="200" y="54" fill="#58a6ff" font-size="30" font-weight="600" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">2,049</text><text x="200" y="77" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">commits in the last 30 days</text>
+<text x="28" y="54" fill="#58a6ff" font-size="30" font-weight="600" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">2,469</text><text x="28" y="77" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">commits</text>
+<text x="200" y="54" fill="#58a6ff" font-size="30" font-weight="600" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">2,295</text><text x="200" y="77" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">commits in the last 30 days</text>
 <text x="460" y="54" fill="#58a6ff" font-size="30" font-weight="600" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">16</text><text x="460" y="77" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">repositories, private included</text>
 <clipPath id="bar"><rect x="28" y="102" width="664" height="12" rx="6"/></clipPath><g clip-path="url(#bar)">
-<rect x="28.00" y="102" width="317.07" height="12" fill="#178600"/>
-<rect x="344.57" y="102" width="107.07" height="12" fill="#dea584"/>
-<rect x="451.14" y="102" width="66.08" height="12" fill="#3572A5"/>
-<rect x="516.72" y="102" width="64.46" height="12" fill="#f34b7d"/>
-<rect x="580.68" y="102" width="46.40" height="12" fill="#e34c26"/>
-<rect x="626.58" y="102" width="32.66" height="12" fill="#f1e05a"/>
-<rect x="658.74" y="102" width="23.25" height="12" fill="#5b5bd6"/>
-<rect x="681.49" y="102" width="11.01" height="12" fill="#663399"/>
+<rect x="28.00" y="102" width="308.58" height="12" fill="#178600"/>
+<rect x="336.08" y="102" width="121.60" height="12" fill="#dea584"/>
+<rect x="457.18" y="102" width="64.74" height="12" fill="#3572A5"/>
+<rect x="521.42" y="102" width="62.74" height="12" fill="#f34b7d"/>
+<rect x="583.66" y="102" width="45.17" height="12" fill="#e34c26"/>
+<rect x="628.33" y="102" width="31.80" height="12" fill="#f1e05a"/>
+<rect x="659.63" y="102" width="22.64" height="12" fill="#5b5bd6"/>
+<rect x="681.77" y="102" width="10.73" height="12" fill="#663399"/>
 </g>
-<circle cx="34" cy="141" r="5" fill="#178600"/><text x="46" y="146" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">C# <tspan fill="#8b949e">46.7%</tspan></text>
-<circle cx="202" cy="141" r="5" fill="#dea584"/><text x="214" y="146" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">Rust <tspan fill="#8b949e">15.7%</tspan></text>
-<circle cx="370" cy="141" r="5" fill="#3572A5"/><text x="382" y="146" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">Python <tspan fill="#8b949e">9.7%</tspan></text>
-<circle cx="538" cy="141" r="5" fill="#f34b7d"/><text x="550" y="146" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">C++ <tspan fill="#8b949e">9.4%</tspan></text>
-<circle cx="34" cy="169" r="5" fill="#e34c26"/><text x="46" y="174" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">HTML <tspan fill="#8b949e">6.8%</tspan></text>
-<circle cx="202" cy="169" r="5" fill="#f1e05a"/><text x="214" y="174" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">JavaScript <tspan fill="#8b949e">4.7%</tspan></text>
-<circle cx="370" cy="169" r="5" fill="#5b5bd6"/><text x="382" y="174" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">Lua <tspan fill="#8b949e">3.4%</tspan></text>
-<circle cx="538" cy="169" r="5" fill="#663399"/><text x="550" y="174" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">CSS <tspan fill="#8b949e">1.6%</tspan></text>
-<text x="28" y="214" fill="#8b949e" font-size="12" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">Updated 24 Dec 2026</text></svg>
+<circle cx="34" cy="141" r="5" fill="#178600"/><text x="46" y="146" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">C# <tspan fill="#8b949e">45.5%</tspan></text>
+<circle cx="202" cy="141" r="5" fill="#dea584"/><text x="214" y="146" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">Rust <tspan fill="#8b949e">17.9%</tspan></text>
+<circle cx="370" cy="141" r="5" fill="#3572A5"/><text x="382" y="146" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">Python <tspan fill="#8b949e">9.5%</tspan></text>
+<circle cx="538" cy="141" r="5" fill="#f34b7d"/><text x="550" y="146" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">C++ <tspan fill="#8b949e">9.2%</tspan></text>
+<circle cx="34" cy="169" r="5" fill="#e34c26"/><text x="46" y="174" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">HTML <tspan fill="#8b949e">6.6%</tspan></text>
+<circle cx="202" cy="169" r="5" fill="#f1e05a"/><text x="214" y="174" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">JavaScript <tspan fill="#8b949e">4.6%</tspan></text>
+<circle cx="370" cy="169" r="5" fill="#5b5bd6"/><text x="382" y="174" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">Lua <tspan fill="#8b949e">3.3%</tspan></text>
+<circle cx="538" cy="169" r="5" fill="#663399"/><text x="550" y="174" fill="#c9d1d9" font-size="14" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">CSS <tspan fill="#8b949e">1.5%</tspan></text>
+<text x="28" y="214" fill="#8b949e" font-size="12" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">Updated 25 Dec 2026</text></svg>
